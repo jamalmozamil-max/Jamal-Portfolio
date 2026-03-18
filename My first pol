@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset=""UTF-8">
+        <title>First polo</title>
+    </head>
+    <body>
+        <h1>MOZAMIL JAMAL</h1>
+        <P>Web Developer</P>
+        <ul>
+            <li><a href="#about">About Me </a></li>
+             <li><a href="#project">Projects Me</a></li>
+              <li><a href="#contact">Contact Me</a></li>
+        </ul>
+<hr>
+<section id="about">
+    <h2 >About ME</h2>
+<P>HELLO I am Mozamil jamal mohammed  Im here to build the web fiorm scratch</P>
+<h3>My Skills</h3>
+<ul>
+    <li>HTML Structure</li>
+    <li>Basic Technical Writing</li>
+    <li> Proplem Solving</li>
+    <h2>my projrct</h2>
+    <h3>1. the recipe</h3>
+<p>a simple website built to share my favorite recipe</p>
+<h3>personal hobby</h3>
+<p>a page dedicated to my love of photography</p>
+<hr>
+<section id="contact">
+    <h2>contact me</h2>
+<p>if you'd like together contact us here</p>
+<ul>
+    <li>email: <a href=""></a></li>
+    <li></li>
+</ul>
+</section>
+
+    </body>
+</html>
